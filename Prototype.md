@@ -19,6 +19,6 @@ The details page includes:
 
 Queries Example\
 Search: Harry Potter\
-Search Page:![](search_page.png)
+Search Page:https://github.com/Chongliang-Utopia/cs5610-f20-team18/blob/master/detail_page.png
 
 Detail Page:![](detail_page.png)
